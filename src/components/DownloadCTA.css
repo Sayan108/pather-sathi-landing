@@ -1,0 +1,123 @@
+.download-cta {
+  padding: 100px 0;
+}
+
+.cta-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.cta-text h2 {
+  color: var(--text-dark);
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+}
+
+.cta-text p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+
+.cta-benefits {
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.cta-benefits li {
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.download-button {
+  text-align: center;
+}
+
+.btn-lg {
+  font-size: 1.1rem;
+  padding: 16px 40px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-icon {
+  font-size: 1.5rem;
+}
+
+.app-info {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.btn.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background-color: #cccccc;
+  border-color: #cccccc;
+  color: white;
+}
+
+.btn.disabled:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .cta-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .cta-text h2 {
+    font-size: 2rem;
+  }
+
+  .cta-text p {
+    font-size: 1rem;
+  }
+
+  .cta-buttons {
+    gap: 20px;
+  }
+
+  .btn-lg {
+    font-size: 1rem;
+    padding: 14px 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .download-cta {
+    padding: 60px 0;
+  }
+
+  .cta-text h2 {
+    font-size: 1.75rem;
+  }
+
+  .cta-benefits li {
+    font-size: 1rem;
+  }
+
+  .btn-lg {
+    flex-direction: column;
+    font-size: 0.95rem;
+    padding: 12px 20px;
+  }
+}

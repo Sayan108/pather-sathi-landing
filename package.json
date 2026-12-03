@@ -1,0 +1,23 @@
+{
+  "name": "pather-sathi-landing",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Landing page and marketing site for Pather Sathi ride-sharing platform",
+  "author": "Pather Sathi Team",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "terser": "^5.51.4",
+    "vite": "^8.4.1"
+  }
+}
