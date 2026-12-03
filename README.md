@@ -2,6 +2,8 @@
 
 A React and Vite landing page for the Pather Sathi driver app. It presents the
 driver workflow and provides a direct Android APK download.
+Visitors can switch between English and Bengali; their selection is saved in
+the browser.
 
 ## Development
 
@@ -28,6 +30,7 @@ statistics. Its content describes functionality in the driver app.
 
 ## Customization
 
-Page sections are in `src/components/`, with shared styles in `src/App.css`.
+Page sections are in `src/components/`, translations are in
+`src/translations.js`, and shared styles are in `src/App.css`.
 The app's driver logo is in `public/driver-logo.png`. See
 [DEPLOYMENT.md](./DEPLOYMENT.md) for deployment guidance.
