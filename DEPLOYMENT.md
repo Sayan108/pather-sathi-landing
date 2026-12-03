@@ -161,22 +161,19 @@ A       @       Your-Provider-IP-Address
 CNAME   www     your-deployed-site.vercel.app
 ```
 
-## Environment Variables
+## APK Download
 
-Create a `.env.local` file (not committed to git):
-
-```
-VITE_API_URL=https://api.pathersathi.com
-VITE_PLAY_STORE_URL=https://play.google.com/store/apps/details?id=com.pathersathi.driver
-VITE_APP_STORE_URL=https://apps.apple.com/app/pather-sathi/id...
-```
+The build copies the signed APK from `public/` to `dist/`. See
+[APP_INTEGRATION.md](./APP_INTEGRATION.md) for signing and device-testing
+considerations. Ensure your host serves the APK and verify the download after
+deployment.
 
 ## Post-Deployment Checklist
 
 - [ ] Site loads successfully
 - [ ] All links work
 - [ ] Forms submit correctly
-- [ ] Download CTAs point to correct app stores
+- [ ] Download CTAs return the intended APK
 - [ ] Mobile responsiveness verified
 - [ ] SEO meta tags present
 - [ ] Analytics tracking setup
@@ -247,7 +244,7 @@ jobs:
 - Check bundle size with `npm run build -- --analyze`
 
 ### App links not working
-- Verify correct Play Store package ID
+- Verify the APK exists on the deployed host and matches the intended build
 - Test links on actual devices
 - Check if app is published in store
 

@@ -1,66 +1,19 @@
-import React, { useState } from 'react'
-import './FAQ.css'
+import { ChevronDown } from 'lucide-react'
+
+const faqs = [
+  { question: 'How do I install the driver app?', answer: 'Download the APK on your Android phone and open the downloaded file. Android may ask you to allow installations from your browser. If you have the debug build installed, you may need to uninstall it first because it uses a different signing key. Uninstalling may remove local app data.' },
+  { question: 'How do I become a driver partner?', answer: 'Sign in with your phone number, complete driver registration and submit the requested identity and vehicle details for verification.' },
+  { question: 'How do I receive ride requests?', answer: 'Once your account is ready, switch your status online in the driver dashboard. The app shows available ride requests with pickup, drop and fare details.' },
+  { question: 'How does the wallet work?', answer: 'The driver app shows your wallet balance and transaction history. Platform fees apply, and a minimum wallet balance may be required to go online. Recharge requires KYC verification.' },
+  { question: 'How do I start a ride?', answer: 'After arriving at the pickup point, ask the rider for their ride OTP and enter it in the app to start the trip.' },
+]
 
 function FAQ() {
-  const [openIndex, setOpenIndex] = useState(null)
-
-  const faqs = [
-    {
-      question: 'How much can I earn as a Pather Sathi driver?',
-      answer: 'Your earnings depend on the number of rides you complete, trip distance, and demand in your area. Most drivers earn between $15-30 per hour. You receive 100% of the ride fare minus the platform fee.'
-    },
-    {
-      question: 'What documents do I need to sign up?',
-      answer: 'You\'ll need: Valid driver\'s license, vehicle registration, insurance proof, and a government-issued ID. All documents must be clear and valid.'
-    },
-    {
-      question: 'How often do I get paid?',
-      answer: 'We offer weekly payouts every Monday directly to your bank account. You can also check your earnings in real-time in the app.'
-    },
-    {
-      question: 'Can I drive my own car?',
-      answer: 'Yes! You can drive your own vehicle as long as it meets our requirements: clean title, good condition, and valid insurance. We also offer vehicle rental programs if needed.'
-    },
-    {
-      question: 'Is there a minimum number of rides I need to complete?',
-      answer: 'No, there\'s no minimum requirement. Drive as much or as little as you want. We recommend completing at least 5 rides in your first week to build your rating.'
-    },
-    {
-      question: 'What if I have an issue or accident?',
-      answer: 'Our 24/7 support team is always available to help. Report issues through the app and we\'ll assist you immediately. We also have insurance coverage for all rides.'
-    }
-  ]
-
-  const toggleFAQ = (index) => {
-    setOpenIndex(openIndex === index ? null : index)
-  }
-
   return (
-    <section className="faq bg-light">
-      <div className="container">
-        <div className="section-header">
-          <h2>Frequently Asked Questions</h2>
-          <p>Get answers to common questions about driving with Pather Sathi</p>
-        </div>
-        <div className="faq-container">
-          {faqs.map((faq, index) => (
-            <div
-              key={index}
-              className={`faq-item ${openIndex === index ? 'active' : ''}`}
-              onClick={() => toggleFAQ(index)}
-            >
-              <div className="faq-question">
-                <h3>{faq.question}</h3>
-                <span className="faq-icon">{openIndex === index ? '−' : '+'}</span>
-              </div>
-              {openIndex === index && (
-                <div className="faq-answer">
-                  <p>{faq.answer}</p>
-                </div>
-              )}
-            </div>
-          ))}
-        </div>
+    <section id="faq" className="section faq">
+      <div className="container faq-layout">
+        <div className="section-heading"><span className="eyebrow">GOOD TO KNOW</span><h2>Questions?<br />We've got you.</h2><p>A few helpful details before you get on the road.</p></div>
+        <div className="faq-list">{faqs.map(({ question, answer }) => <details className="faq-item" key={question}><summary>{question}<ChevronDown size={20} /></summary><p>{answer}</p></details>)}</div>
       </div>
     </section>
   )

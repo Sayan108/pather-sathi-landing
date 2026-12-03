@@ -1,44 +1,16 @@
-import React from 'react'
-import './DownloadCTA.css'
+import { ArrowDownToLine, ShieldCheck, Smartphone } from 'lucide-react'
+import { apkUrl } from '../download'
 
 function DownloadCTA() {
   return (
-    <section className="download-cta bg-light">
+    <section id="download" className="section download-section">
       <div className="container">
-        <div className="cta-content">
-          <div className="cta-text">
-            <h2>Ready to Start Earning?</h2>
-            <p>Join thousands of drivers who are earning on their own terms with Pather Sathi. Download the app today and complete your first ride within hours.</p>
-            <ul className="cta-benefits">
-              <li>✓ Instant sign-up and approval</li>
-              <li>✓ No hidden fees or commissions</li>
-              <li>✓ 24/7 customer support</li>
-              <li>✓ Fast weekly payouts</li>
-            </ul>
+        <div className="download-panel">
+          <div><span className="eyebrow light">YOUR NEXT RIDE STARTS HERE</span><h2>Take Pather Sathi<br />along for the ride.</h2><p>Download the driver app for Android and get started.</p>
+            <a className="btn btn-white" href={apkUrl} download><ArrowDownToLine size={19} /> Download driver APK</a>
+            <p className="download-note light-note">Android may ask you to allow installation from your browser.</p>
           </div>
-          <div className="cta-buttons">
-            <div className="download-button">
-              <a href="https://play.google.com/store/apps/details?id=com.pathersathi.driver" className="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
-                <span className="btn-icon">📱</span>
-                Download for Android
-              </a>
-              <p className="app-info">Available on Google Play Store</p>
-            </div>
-            <div className="download-button">
-              <a href="#" className="btn btn-secondary btn-lg disabled" title="Coming Soon">
-                <span className="btn-icon">🍎</span>
-                Download for iOS
-              </a>
-              <p className="app-info">Coming Soon</p>
-            </div>
-            <div className="download-button">
-              <a href="#contact" className="btn btn-outline btn-lg">
-                <span className="btn-icon">📧</span>
-                Get APK Direct Download
-              </a>
-              <p className="app-info">Request direct download link</p>
-            </div>
-          </div>
+          <div className="download-art" aria-hidden="true"><div className="download-art-inner"><Smartphone size={52} /><span><ShieldCheck size={18} /> DRIVER APP</span></div></div>
         </div>
       </div>
     </section>
